@@ -13,7 +13,7 @@ Amplitude.init({
                                 "cover_art_url": "img/album.jpg"
                                   }
                                   ]
-                                  });
+                                  });Amplitude
 
                                   window.onkeydown = function(e) {
                                     return !(e.keyCode == 32);
@@ -27,5 +27,4 @@ Amplitude.init({
                                     var x = e.pageX - offset.left;
 
                                     Amplitude.setSongPlayedPercentage( ( parseFloat( x ) / parseFloat( this.offsetWidth) ) * 100 );
-                                    });
-})
+                                });                       
